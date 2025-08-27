@@ -1,0 +1,56 @@
+.header {
+  width: 100%;
+  height: 80px;
+  background: #f1f1f1;
+}
+.navbar {
+  width: 100%;
+  height: 80px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  &__logo {
+    width: 163px;
+    height: 48px;
+  }
+  &__lists {
+    align-items: center;
+    display: flex;
+    align-items: center;
+    gap: 38px;
+  }
+  &__list {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+  }
+  &__menu {
+    font-size: 30px;
+    display: none;
+  }
+  &__select {
+    padding: 10px;
+    border-radius: 5px;
+  }
+}
+
+@media (max-width: 1150px) {
+  .navbar {
+    justify-content: flex-start;
+    gap: 20px;
+
+    &__lists {
+      display: none;
+    }
+    &__menu {
+      display: block;
+    }
+    &__logo {
+      margin-right: auto;
+    }
+  }
+}
